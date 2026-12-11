@@ -1,7 +1,7 @@
 {
   "format": "nixus-pack-index",
   "format_version": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-12-11",
   "store": {
     "name": "Kho cài đặt Nixus",
     "url": "https://github.com/duyanhehe/nixus-store"
@@ -2282,7 +2282,7 @@
         "vi": "Bộ skill quy trình làm việc nổi nhất cho dân lập trình (obra/superpowers): brainstorm trước khi code, viết và thực thi plan, TDD, gỡ lỗi có hệ thống, review code hai chiều, git worktree, kiểm chứng trước khi báo xong.",
         "en": "The most popular workflow skills for developers (obra/superpowers): brainstorm before coding, write and execute plans, TDD, systematic debugging, both sides of code review, git worktrees, verify before claiming done."
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "Jesse Vincent",
         "url": "https://github.com/obra/superpowers"
@@ -2294,15 +2294,15 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.superpowers",
       "source": "https://github.com/obra/superpowers",
       "license": "MIT",
       "upstream": {
         "repo": "obra/superpowers",
         "ref": "main",
-        "commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
-        "synced": "2026-10-28"
+        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -2324,13 +2324,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-superpowers-1.0.2.zip",
-        "sha256": "7155baedbf8b4ee5eb0a3d849b825d292b052ba37175d904ad1a745b7ec4c065",
-        "size": 197661
-      },
-      "replaces": [
-        "javis.superpowers"
-      ]
+        "url": "dist/nixus-superpowers-1.0.3.zip",
+        "sha256": "804e309c45bd98e2ab17c618924eefc074fa617912bffbb70db12f3d1876dad8",
+        "size": 195454
+      }
     },
     {
       "id": "nixus.playwright",
@@ -3405,7 +3402,7 @@
         "vi": "Skill của Lemomo dựng phim ngắn hoàn toàn bằng code theo 59 phong cách (sơn dầu, màu nước, ukiyo-e, ảnh vệ tinh...): kịch bản, hình, nhạc, lồng tiếng. Cần Node 20+, ffmpeg, Python 3.11+; chạy tốt nhất với Claude.",
         "en": "Lemomo's skill for short films made entirely in code in 59 styles (oil paint, watercolor, ukiyo-e, satellite...): story, picture, score, narration. Needs Node 20+, ffmpeg, Python 3.11+; tuned for Claude."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Lemomo",
         "url": "https://github.com/lemomo-ai/lemo-opuscar"
@@ -3417,15 +3414,15 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.lemo-opuscar",
       "source": "https://github.com/lemomo-ai/lemo-opuscar",
       "license": "MIT",
       "upstream": {
         "repo": "lemomo-ai/lemo-opuscar",
         "ref": "main",
-        "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
-        "synced": "2026-10-28"
+        "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -3433,13 +3430,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-lemo-opuscar-1.0.1.zip",
-        "sha256": "e0b46850604edd4a0c917283a20453e589037c7cdb83383c45754381ca6ba3a9",
-        "size": 6946
-      },
-      "replaces": [
-        "javis.lemo-opuscar"
-      ]
+        "url": "dist/nixus-lemo-opuscar-1.0.2.zip",
+        "sha256": "39c816e0fe53e71d61e8855e6b1e192334f5033341fbac14d7ac3bcee12be853",
+        "size": 10971
+      }
     },
     {
       "id": "nixus.remotion",
@@ -3452,7 +3446,7 @@
         "vi": "Bộ skill chính chủ của Remotion (remotion.dev): tạo dự án video bằng React, hoạt hình, chữ và hiệu ứng, phụ đề, bản đồ, xem trước và xuất video. Theo repo gốc, cập nhật mỗi khi Remotion sửa skill.",
         "en": "Remotion's official skills (remotion.dev): create React video projects, animation, type and effects, captions, maps, preview and render. Follows the source repo and updates whenever Remotion changes its skills."
       },
-      "version": "1.0.5",
+      "version": "1.0.6",
       "author": {
         "name": "Remotion",
         "url": "https://github.com/remotion-dev/skills"
@@ -3464,15 +3458,15 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.remotion",
       "source": "https://github.com/remotion-dev/skills",
       "license": "Remotion License",
       "upstream": {
         "repo": "remotion-dev/skills",
         "ref": "main",
-        "commit": "1fc074b74b95cfecf7b1e419132f2cfe23dafebe",
-        "synced": "2026-11-11"
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -3480,6 +3474,7 @@
           "remotion-captions",
           "remotion-create",
           "remotion-docs",
+          "remotion-elements",
           "remotion-interactivity",
           "remotion-license",
           "remotion-maps",
@@ -3492,13 +3487,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-remotion-1.0.5.zip",
-        "sha256": "42b1001d5a97fc250df7045f75fde8d0c79f231a50b8f7356381970058728eb7",
-        "size": 884563
-      },
-      "replaces": [
-        "javis.remotion"
-      ]
+        "url": "dist/nixus-remotion-1.0.6.zip",
+        "sha256": "a5d643763a39f831ace2e40abfe0ccfb3f5e14717a557b95746fdd944196f247",
+        "size": 402153
+      }
     },
     {
       "id": "nixus.anthropic-marketing",
@@ -3647,7 +3639,7 @@
         "vi": "12 skill chính chủ Anthropic (anthropics/skills): thiết kế giao diện đẹp, poster và ảnh nghệ thuật, nhận diện thương hiệu, bộ theme, văn bản nội bộ, dựng trang web, kiểm thử web, viết MCP và tự tạo skill mới.",
         "en": "12 official Anthropic skills (anthropics/skills): polished front-end design, posters and generative art, brand guidelines, theme sets, internal comms, web artifacts, web app testing, building MCP servers and creating new skills."
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "Anthropic",
         "url": "https://github.com/anthropics/skills"
@@ -3659,15 +3651,15 @@
       },
       "tier": "code",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.anthropic-skills",
       "source": "https://github.com/anthropics/skills",
       "license": "Apache-2.0",
       "upstream": {
         "repo": "anthropics/skills",
         "ref": "main",
-        "commit": "ca45fc496a3436251f191354091d557da31c15b5",
-        "synced": "2026-10-29"
+        "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -3686,13 +3678,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-anthropic-skills-1.0.2.zip",
-        "sha256": "4a4da619922b1091cffcb35938a17f3b40389e3ff5276d592698b26b8561f652",
-        "size": 3737158
-      },
-      "replaces": [
-        "javis.anthropic-skills"
-      ]
+        "url": "dist/nixus-anthropic-skills-1.0.3.zip",
+        "sha256": "1843f8034ff3a33a435a8726c283811aa7a9d14deaef2a2b4ceb8ba2b2f99a53",
+        "size": 3951006
+      }
     },
     {
       "id": "nixus.anthropic-small-business",
@@ -3795,7 +3784,7 @@
         "vi": "12 skill của GitNexus: dựng đồ thị phụ thuộc của cả codebase rồi dùng nó để khám phá mã, gỡ lỗi, đánh giá tác động trước khi sửa, refactor, review PR. Cần chạy npx gitnexus analyze. Giấy phép chỉ cho dùng phi thương mại.",
         "en": "12 GitNexus skills: index the whole codebase into a dependency graph and use it to explore code, debug, check impact before an edit, refactor and review PRs. Needs npx gitnexus analyze. Licensed for noncommercial use only."
       },
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": {
         "name": "Abhigyan Patwari",
         "url": "https://github.com/abhigyanpatwari/GitNexus"
@@ -3807,15 +3796,15 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.gitnexus",
       "source": "https://github.com/abhigyanpatwari/GitNexus",
       "license": "PolyForm-Noncommercial-1.0.0",
       "upstream": {
         "repo": "abhigyanpatwari/GitNexus",
         "ref": "main",
-        "commit": "fb85794c621f89217ceb7fc9e708459e4f21ba77",
-        "synced": "2026-11-05"
+        "commit": "fdec39d2bce3e3e9471cdaeb1b3ae68b22c89118",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -3834,13 +3823,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-gitnexus-1.0.3.zip",
-        "sha256": "695f1785a1a200e30c1807e6c84a12ab9be30f47c8a5f65e20a00472c1609224",
-        "size": 150037
-      },
-      "replaces": [
-        "javis.gitnexus"
-      ]
+        "url": "dist/nixus-gitnexus-1.0.4.zip",
+        "sha256": "b7f5f2d5bd7de9f7f5f767aab9f89fffc75c3ca2e2ec02ca20e7ff3f1729692c",
+        "size": 154872
+      }
     },
     {
       "id": "nixus.humanizer",
@@ -3853,7 +3839,7 @@
         "vi": "Skill sửa văn bản cho bớt mùi AI: nhận ra và gỡ các dấu hiệu quen thuộc (từ sáo rỗng, câu ba vế, kết luận chung chung) để bài viết đọc như người thật viết. Dùng tốt nhất với nội dung tiếng Anh.",
         "en": "Edits text so it stops sounding like AI: spots and removes the familiar tells (stock words, rule of three, vague wrap-ups) so the piece reads as written by a person. Works best on English."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Siqi Chen",
         "url": "https://github.com/blader/humanizer"
@@ -3865,15 +3851,15 @@
       },
       "tier": "code",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.humanizer",
       "source": "https://github.com/blader/humanizer",
       "license": "MIT",
       "upstream": {
         "repo": "blader/humanizer",
         "ref": "main",
-        "commit": "0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0",
-        "synced": "2026-10-28"
+        "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -3881,13 +3867,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-humanizer-1.0.1.zip",
-        "sha256": "d853cbff3b66d573fb0df8bae9a4dcea7caebc1b87bc4e87ab3a5006cf22115a",
-        "size": 28096
-      },
-      "replaces": [
-        "javis.humanizer"
-      ]
+        "url": "dist/nixus-humanizer-1.0.2.zip",
+        "sha256": "83214d46d38707a0cecc6778a9060e342a2ee0317f80d9f83e021dae4302d7d4",
+        "size": 30780
+      }
     },
     {
       "id": "nixus.hyperframes",
@@ -3900,7 +3883,7 @@
         "vi": "Bộ skill của HeyGen để AI làm video bằng HTML: lên ý tưởng, dựng cảnh, hoạt hình, slideshow, lấy thiết kế từ Figma, chuyển dự án Remotion sang, rồi xuất video. Cần Node 22+ và ffmpeg.",
         "en": "HeyGen's skills for making video in HTML: plan, build scenes, animate, slideshows, pull designs from Figma, migrate Remotion projects, then render. Needs Node 22+ and ffmpeg."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "HeyGen",
         "url": "https://github.com/heygen-com/hyperframes"
@@ -3912,15 +3895,15 @@
       },
       "tier": "code",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.hyperframes",
       "source": "https://github.com/heygen-com/hyperframes",
       "license": "Apache-2.0",
       "upstream": {
         "repo": "heygen-com/hyperframes",
         "ref": "main",
-        "commit": "7758d9b8fd507384573eb56ba84cc62fb20444c6",
-        "synced": "2026-10-28"
+        "commit": "150542e6e68f5559a22f35a9c617e993d3446fd0",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -3930,17 +3913,16 @@
           "hyperframes-registry",
           "media-use",
           "remotion-to-hyperframes",
-          "slideshow"
+          "reverse-any-video",
+          "slideshow",
+          "style-sampling"
         ]
       },
       "download": {
-        "url": "dist/nixus-hyperframes-1.0.1.zip",
-        "sha256": "8e8527713a240c99ac790da9d951db532e903aa578c71177b6566979d1cfdbcf",
-        "size": 2077766
-      },
-      "replaces": [
-        "javis.hyperframes"
-      ]
+        "url": "dist/nixus-hyperframes-1.0.2.zip",
+        "sha256": "2982f0efd160fc8630817c51dbea87538dc251c1b3511fb66a6489df1de51229",
+        "size": 2237271
+      }
     },
     {
       "id": "nixus.marketingskills",
@@ -3953,7 +3935,7 @@
         "vi": "52 skill marketing của Corey Haines, repo marketing nhiều sao nhất: viết copy, tối ưu chuyển đổi, SEO và SEO cho AI, quảng cáo, email, định giá, ra mắt sản phẩm, giới thiệu bạn bè, đo lường, chống rời bỏ.",
         "en": "Corey Haines's 52 marketing skills, the most-starred marketing repo: copywriting, conversion, SEO and AI search, ads, email, pricing, launches, referrals, analytics and churn prevention."
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "Corey Haines",
         "url": "https://github.com/coreyhaines31/marketingskills"
@@ -3965,15 +3947,15 @@
       },
       "tier": "code",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.marketingskills",
       "source": "https://github.com/coreyhaines31/marketingskills",
       "license": "MIT",
       "upstream": {
         "repo": "coreyhaines31/marketingskills",
         "ref": "main",
-        "commit": "820ad2c1c0ac4cc350158bd7912c753681a7d173",
-        "synced": "2026-10-30"
+        "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -4020,6 +4002,7 @@
           "prospecting",
           "public-relations",
           "referrals",
+          "reverse-engineer-marketing",
           "revops",
           "sales-enablement",
           "schema",
@@ -4032,13 +4015,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-marketingskills-1.0.2.zip",
-        "sha256": "c6e4df63e6d8d19d3be0c368cd48c098efb12e72565993a04de2551191602377",
-        "size": 1691441
-      },
-      "replaces": [
-        "javis.marketingskills"
-      ]
+        "url": "dist/nixus-marketingskills-1.0.3.zip",
+        "sha256": "9c7e7e33a2b600091b52a0d59d114380e1a7c431684702f89bbe016694be4d03",
+        "size": 2026784
+      }
     },
     {
       "id": "nixus.mattpocock",
@@ -4051,7 +4031,7 @@
         "vi": "Bộ skill của Matt Pocock: thiết kế codebase, chẩn đoán lỗi, TDD, viết spec và chia ticket, review code, nguyên mẫu nhanh, cùng các skill làm việc như hỏi vặn ý tưởng (grill-me), bàn giao, viết cho AI agent.",
         "en": "Matt Pocock's skills: codebase design, diagnosing bugs, TDD, writing specs and splitting tickets, code review, quick prototypes, plus working skills such as grill-me, handoffs and writing for agents."
       },
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": {
         "name": "Matt Pocock",
         "url": "https://github.com/mattpocock/skills"
@@ -4063,15 +4043,15 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.mattpocock",
       "source": "https://github.com/mattpocock/skills",
       "license": "MIT",
       "upstream": {
         "repo": "mattpocock/skills",
         "ref": "main",
-        "commit": "a496f5513d4a4cf889bc48e189e579f4b0bdf6aa",
-        "synced": "2026-10-30"
+        "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -4105,13 +4085,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-mattpocock-1.0.3.zip",
-        "sha256": "f0a297b1d419acf18357c9c8aa7663f679f7c2d5e8d85be4c06f8af096bfa139",
-        "size": 113519
-      },
-      "replaces": [
-        "javis.mattpocock"
-      ]
+        "url": "dist/nixus-mattpocock-1.0.4.zip",
+        "sha256": "dbb0bbf7b3936c9e2aff35e3d489f3993b2740e9477ae1e6b7a4f58d73a9c687",
+        "size": 112454
+      }
     },
     {
       "id": "nixus.rea",
@@ -4124,7 +4101,7 @@
         "vi": "Skill của REA (Reverse Engineer Anything), repo AI đang nổi nhất GitHub: phân tích app Electron/JavaScript, tệp chạy, firmware và trang web khi không có mã nguồn, so sánh phiên bản, dịch ngược. Cần cài công cụ rea (npm rea-agents).",
         "en": "The REA (Reverse Engineer Anything) skill, GitHub's top trending AI repo: analyse Electron/JavaScript apps, binaries, firmware and web apps without their source, compare versions, decompile. Needs the rea tool (npm rea-agents)."
       },
-      "version": "1.0.11",
+      "version": "1.0.12",
       "author": {
         "name": "morluto",
         "url": "https://github.com/morluto/rea"
@@ -4136,15 +4113,15 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.rea",
       "source": "https://github.com/morluto/rea",
       "license": "MIT",
       "upstream": {
         "repo": "morluto/rea",
         "ref": "main",
-        "commit": "dda2d4029548f820bf5621b3bc1dd1ce381446a2",
-        "synced": "2026-11-09"
+        "commit": "8f214026613cb0e389902bc3ed2b22c83bc64bdb",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -4152,13 +4129,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-rea-1.0.11.zip",
-        "sha256": "d8b53cd65db9417d28c4c24b2e99114502a7db2c571330f53c0f03f18a003909",
-        "size": 75931
-      },
-      "replaces": [
-        "javis.rea"
-      ]
+        "url": "dist/nixus-rea-1.0.12.zip",
+        "sha256": "e303f90be26ffeed8227ca9f8ce03b94dc3eac3f68a3d32fe87bb6a0a20b0df4",
+        "size": 105810
+      }
     },
     {
       "id": "nixus.ui-ux-pro-max",
@@ -4171,7 +4145,7 @@
         "vi": "Bộ skill thiết kế giao diện nổi nhất: kho phong cách, bảng màu, cặp font và quy tắc UX để AI dựng trang web, landing page, banner, slide và hệ thống thiết kế đẹp ngay lần đầu. Cần Python 3.",
         "en": "The most popular interface design skills: a library of styles, palettes, font pairings and UX rules so the AI builds websites, landing pages, banners, slides and design systems that look right first time. Needs Python 3."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Next Level Builder",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -4183,15 +4157,15 @@
       },
       "tier": "code",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.ui-ux-pro-max",
       "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "license": "MIT",
       "upstream": {
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
         "ref": "main",
-        "commit": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
-        "synced": "2026-10-28"
+        "commit": "95b29e8302d486bb41278b3e0d3602637d7e059a",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -4205,13 +4179,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-ui-ux-pro-max-1.0.1.zip",
-        "sha256": "d255aa48edaaf4104ea10cd1211a395efb10c94b9eb719be53034389b452c63e",
-        "size": 3552654
-      },
-      "replaces": [
-        "javis.ui-ux-pro-max"
-      ]
+        "url": "dist/nixus-ui-ux-pro-max-1.0.2.zip",
+        "sha256": "76b88ec232c3fd7a5d230f5f1279c40057c463adb8f549ad9f9478b79f11d606",
+        "size": 3641088
+      }
     },
     {
       "id": "nixus.vercel-skills",
@@ -4224,7 +4195,7 @@
         "vi": "Skill chính chủ của Vercel: thực hành tốt nhất cho React và Next.js, React Native, hiệu ứng chuyển trang, nguyên tắc thiết kế giao diện web, viết nội dung rõ ràng, và triển khai lên Vercel.",
         "en": "Vercel's official skills: React and Next.js best practices, React Native, view transitions, web interface design guidelines, clear writing, and deploying to Vercel."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Vercel",
         "url": "https://github.com/vercel-labs/agent-skills"
@@ -4236,15 +4207,15 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.vercel-skills",
       "source": "https://github.com/vercel-labs/agent-skills",
       "license": "MIT",
       "upstream": {
         "repo": "vercel-labs/agent-skills",
         "ref": "main",
-        "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
-        "synced": "2026-10-28"
+        "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -4260,13 +4231,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-vercel-skills-1.0.1.zip",
-        "sha256": "b9c0ca109b46e301705c2554c17ce2eb2ee3c02ab4d9c084b83b92b197bfbc22",
-        "size": 554271
-      },
-      "replaces": [
-        "javis.vercel-skills"
-      ]
+        "url": "dist/nixus-vercel-skills-1.0.2.zip",
+        "sha256": "5aff787f91877ea78c8f5b391641862971b5ad0f48ee1421c3e8202936162119",
+        "size": 558772
+      }
     },
     {
       "id": "nixus.video-use",
@@ -4327,7 +4295,7 @@
         "vi": "Skill lập kế hoạch kiểu Manus: việc dài được chia thành kế hoạch, ghi chú và tiến độ trong tệp markdown, nên AI không quên mục tiêu giữa chừng và làm tiếp được sau khi gián đoạn.",
         "en": "Manus-style planning: long tasks keep their plan, findings and progress in markdown files, so the AI does not lose the goal halfway and can pick up after an interruption."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Ahmad Othman Adi",
         "url": "https://github.com/OthmanAdi/planning-with-files"
@@ -4339,15 +4307,15 @@
       },
       "tier": "code",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.planning-with-files",
       "source": "https://github.com/OthmanAdi/planning-with-files",
       "license": "MIT",
       "upstream": {
         "repo": "OthmanAdi/planning-with-files",
         "ref": "master",
-        "commit": "dcdfb278de53fdb69b2067ea173dbb1de45345a3",
-        "synced": "2026-10-28"
+        "commit": "e400c9c974a2c955d3b50ec00e3b5025ecd670ec",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -4355,13 +4323,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-planning-with-files-1.0.1.zip",
-        "sha256": "9bd770361097f4139b0aec4ae6f7bb99bc79d9dbc4abbbc18a5c1da0c8932e05",
-        "size": 161968
-      },
-      "replaces": [
-        "javis.planning-with-files"
-      ]
+        "url": "dist/nixus-planning-with-files-1.0.2.zip",
+        "sha256": "c69c022efb2c9a05ef0ebf2e4d07b0e21acbf98999dee0c2e6212ad2f6d7a11c",
+        "size": 208463
+      }
     },
     {
       "id": "nixus.flowkit",
@@ -4501,7 +4466,7 @@
         "vi": "Trọn bộ agency-agents, hơn 280 agent chuyên gia theo 18 nhóm: lập trình, thiết kế, marketing, quảng cáo, bán hàng, tài chính, bảo mật, làm game, bản đồ GIS, chuyên gia ngành. Mỗi agent có tính cách, quy trình và đầu ra rõ ràng. Muốn cài lẻ từng agent thì tìm ở tab Agent.",
         "en": "The full agency-agents set, 280+ expert agents in 18 divisions: engineering, design, marketing, paid media, sales, finance, security, game development, GIS, industry specialists. Each has a personality, process and clear deliverables. To install one at a time, see the Agents tab."
       },
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": {
         "name": "msitarzewski",
         "url": "https://github.com/msitarzewski/agency-agents"
@@ -4513,15 +4478,15 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.agency-agents",
       "source": "https://github.com/msitarzewski/agency-agents",
       "license": "MIT",
       "upstream": {
         "repo": "msitarzewski/agency-agents",
         "ref": "main",
-        "commit": "8ae6164602c95ca78828b148b9052460ee426885",
-        "synced": "2026-11-09"
+        "commit": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+        "synced": "2026-12-11"
       },
       "provides": {
         "agents": [
@@ -4811,13 +4776,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-agency-agents-1.0.3.zip",
-        "sha256": "846ca5ad5dcbade1d9f29c7beb5a4dae52c43819e11e34c12d620e44e1f920a5",
-        "size": 1768169
-      },
-      "replaces": [
-        "javis.agency-agents"
-      ]
+        "url": "dist/nixus-agency-agents-1.0.4.zip",
+        "sha256": "a937d322921d5ce76a5ba8bb8253e108c82f4e4021fba19ad7de193bd6b70ec5",
+        "size": 1768513
+      }
     },
     {
       "id": "nixus.agency.academic-anthropologist",
@@ -6468,7 +6430,7 @@
         "vi": "Thiết kế schema, tối ưu truy vấn, chiến lược index và tinh chỉnh hiệu năng cho PostgreSQL, MySQL và các nền tảng mới như Supabase, PlanetScale.",
         "en": "Expert database specialist focusing on schema design, query optimization, indexing strategies, and performance tuning for PostgreSQL, MySQL, and modern databases like Supabase and PlanetScale."
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "msitarzewski",
         "url": "https://github.com/msitarzewski/agency-agents"
@@ -6480,7 +6442,7 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.agency.engineering-database-optimizer",
       "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-database-optimizer.md",
       "license": "MIT",
@@ -6491,9 +6453,9 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-agency-engineering-database-optimizer-1.0.2.zip",
-        "sha256": "4552e9e0ccb7485e1b8a0e3ddc9374903633f9db85ac19cf2fe76acc26faa501",
-        "size": 5067
+        "url": "dist/nixus-agency-engineering-database-optimizer-1.0.3.zip",
+        "sha256": "035b6ec757492ff51303951fda4ca5bed85444c0556ec9919e733f1fd39567da",
+        "size": 5392
       }
     },
     {
@@ -13839,7 +13801,7 @@
         "vi": "Bảo mật phòng thủ: quét mọi lần nộp code tìm khoá bí mật và dữ liệu nhạy cảm trước tiên, rồi triển khai hoặc soát các lớp kiểm soát bảo mật theo chuẩn của tổ chức.",
         "en": "Defensive application security specialist who scans every code submission for secrets and sensitive data exposure before anything else, then implements or audits security controls following the organization's security standard - covering authentication, authorization, tokens, cookies, HTTP..."
       },
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": {
         "name": "msitarzewski",
         "url": "https://github.com/msitarzewski/agency-agents"
@@ -13851,7 +13813,7 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.agency.security-senior-secops",
       "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-senior-secops.md",
       "license": "MIT",
@@ -13862,9 +13824,9 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-agency-security-senior-secops-1.0.3.zip",
-        "sha256": "3c0f95cd52ac99e776b247ae8d2899b79c7bea3ccf8f61882e33aacc017a445b",
-        "size": 14867
+        "url": "dist/nixus-agency-security-senior-secops-1.0.4.zip",
+        "sha256": "a687b9ae46c9b03de296fa58d011bf2378315e729792f80dfc8e95087d593412",
+        "size": 14898
       }
     },
     {
@@ -15867,7 +15829,7 @@
         "vi": "24 skill SEO của Claude SEO: kiểm tra cả website, phân tích từng trang, SEO kỹ thuật và Core Web Vitals, schema, sitemap, nội dung E-E-A-T, SEO địa phương, thương mại điện tử, backlink, SEO cho AI (GEO). Cần Python 3.11 trở lên.",
         "en": "24 Claude SEO skills: full site audits, single-page analysis, technical SEO and Core Web Vitals, schema, sitemaps, E-E-A-T content, local SEO, ecommerce, backlinks and AI search (GEO). Needs Python 3.11 or newer."
       },
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": {
         "name": "AgriciDaniel",
         "url": "https://github.com/AgriciDaniel/claude-seo"
@@ -15879,15 +15841,15 @@
       },
       "tier": "code",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.claude-seo",
       "source": "https://github.com/AgriciDaniel/claude-seo",
       "license": "MIT",
       "upstream": {
         "repo": "AgriciDaniel/claude-seo",
         "ref": "main",
-        "commit": "6be93f45064ffbadced572b5d5c95f55fd263af0",
-        "synced": "2026-11-06"
+        "commit": "b209a0976b2bf5b1363c537c2505a53c2680316f",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -15895,6 +15857,7 @@
           "seo-agentic",
           "seo-audit",
           "seo-backlinks",
+          "seo-bing",
           "seo-cluster",
           "seo-competitor-pages",
           "seo-content",
@@ -15910,21 +15873,20 @@
           "seo-maps",
           "seo-page",
           "seo-plan",
+          "seo-posthog",
           "seo-programmatic",
           "seo-schema",
+          "seo-shopify",
           "seo-sitemap",
           "seo-sxo",
           "seo-technical"
         ]
       },
       "download": {
-        "url": "dist/nixus-claude-seo-1.0.3.zip",
-        "sha256": "13eb0f69a19dfc2f1dbb081551d3d92038d480fcc74fb91589f3ccb841b5b494",
-        "size": 676414
-      },
-      "replaces": [
-        "javis.claude-seo"
-      ]
+        "url": "dist/nixus-claude-seo-1.0.4.zip",
+        "sha256": "b0cbe9009fedef09a2c97f865ca9f86c5de23c8f621c94acd9f4f0bbe5abdf4b",
+        "size": 961937
+      }
     },
     {
       "id": "nixus.scrapling",
@@ -15979,7 +15941,7 @@
         "vi": "Skill chính chủ của Scrapling, thư viện cào web hơn 100 nghìn sao: dạy AI viết mã cào đúng API mới nhất, từ tải một trang, vượt chống bot (Cloudflare), chạy JavaScript, tới spider cào cả site có tạm dừng và chạy tiếp. Cần Python 3.10 trở lên. Dùng tốt nhất với bộ não có shell.",
         "en": "The official skill for Scrapling, the 100k-star web scraping library: teaches the AI to write scrapers against the current API, from a single fetch, anti-bot bypass (Cloudflare) and JavaScript rendering to full-site spiders with pause and resume. Needs Python 3.10+. Works best on an engine with a shell."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Karim Shoair (D4Vinci)",
         "url": "https://github.com/D4Vinci/Scrapling"
@@ -15991,15 +15953,15 @@
       },
       "tier": "code",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-11",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.scrapling-skill",
       "source": "https://github.com/D4Vinci/Scrapling",
       "license": "BSD-3-Clause",
       "upstream": {
         "repo": "D4Vinci/Scrapling",
         "ref": "main",
-        "commit": "bb223f2f5fc8f743772751a5ce283ef7851ca6be",
-        "synced": "2026-11-12"
+        "commit": "d36a41dcd85902b546d896a5497804ee33f1ff8f",
+        "synced": "2026-12-11"
       },
       "provides": {
         "skills": [
@@ -16007,13 +15969,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-scrapling-skill-1.0.1.zip",
-        "sha256": "07e5bd861debdd9b81dbd00af3f5e0a0a5d5eefdb6cdc89082b2e47fa47ccf33",
-        "size": 100493
-      },
-      "replaces": [
-        "javis.scrapling-skill"
-      ]
+        "url": "dist/nixus-scrapling-skill-1.0.2.zip",
+        "sha256": "61025aed82116122475e26446478eafab5d9be74fe44241d332f524c1d52e7d8",
+        "size": 101909
+      }
     }
   ]
 }
