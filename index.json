@@ -1,7 +1,7 @@
 {
   "format": "nixus-pack-index",
   "format_version": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-12-18",
   "store": {
     "name": "Kho cài đặt Nixus",
     "url": "https://github.com/duyanhehe/nixus-store"
@@ -3705,7 +3705,7 @@
         "vi": "44 skill chính chủ Anthropic cho chủ doanh nghiệp nhỏ: tình hình kinh doanh, dòng tiền, đòi công nợ, trả hoá đơn, quảng cáo, nội dung mạng xã hội, tìm khách, tuyển người, tồn kho, chốt sổ tháng và thuế.",
         "en": "44 official Anthropic skills for small business owners: business pulse, cash flow, invoice chasing, paying bills, ads, social content, finding leads, hiring, inventory, month-end close and taxes."
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "Anthropic",
         "url": "https://github.com/anthropics/knowledge-work-plugins"
@@ -3717,15 +3717,15 @@
       },
       "tier": "data",
       "verified": true,
-      "updated": "2026-11-24",
+      "updated": "2026-12-18",
       "homepage": "https://github.com/duyanhehe/nixus-store/tree/main/packs/nixus.anthropic-small-business",
       "source": "https://github.com/anthropics/knowledge-work-plugins",
       "license": "Apache-2.0",
       "upstream": {
         "repo": "anthropics/knowledge-work-plugins",
         "ref": "main",
-        "commit": "02717ef04446b6ef5aa4b8af15bb536d79f42ed0",
-        "synced": "2026-11-13"
+        "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+        "synced": "2026-12-18"
       },
       "provides": {
         "skills": [
@@ -3776,13 +3776,10 @@
         ]
       },
       "download": {
-        "url": "dist/nixus-anthropic-small-business-1.0.2.zip",
-        "sha256": "ef8a7744e09abefcfb7ad1deab87205bfe5853bf92ba59739b2cf4360d28d821",
-        "size": 574473
-      },
-      "replaces": [
-        "javis.anthropic-small-business"
-      ]
+        "url": "dist/nixus-anthropic-small-business-1.0.3.zip",
+        "sha256": "9def7bf0777dc899155b4b32240d5c7aa45d039c0d2edbf26094901a44819e8a",
+        "size": 573570
+      }
     },
     {
       "id": "nixus.gitnexus",
